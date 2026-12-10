@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#8e2346">
+  <title>Kartiki & Akash | Wedding Invitation</title>
+  <meta name="description" content="A beautiful celebration of love. Join Kartiki and Akash on their special day.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="petals" aria-hidden="true"></div>
+  <header class="hero" id="home">
+    <nav><a class="brand" href="#home">K <span>♥</span> A</a><a class="nav-link" href="#events">Our celebration</a></nav>
+    <div class="hero-content">
+      <p class="eyebrow">TOGETHER WITH OUR FAMILIES</p>
+      <h1>Kartiki <span class="heart">♥</span> Akash</h1>
+      <p class="script-line">Two hearts. One beautiful forever.</p>
+      <div class="ornament">✦　❀　✦</div>
+      <p class="invite-copy">Joyfully invite you to be part of our wedding celebration</p>
+      <p class="date-line">10 <span>FEBRUARY</span> 2027</p>
+      <a class="primary-btn" href="#events">Explore the invitation <span>↓</span></a>
+    </div>
+    <div class="hero-bottom">WITH LOVE, WE BEGIN OUR FOREVER</div>
+  </header>
+
+  <main>
+    <section class="welcome section">
+      <p class="eyebrow">A NOTE FOR YOU</p>
+      <h2 id="guestGreeting">Dear Guest,</h2>
+      <p class="welcome-text" id="guestMessage">Your presence will make our celebration even more special. We would be delighted to celebrate these unforgettable moments with you.</p>
+      <div class="signature">With love, <strong>Kartiki & Akash</strong></div>
+    </section>
+
+    <section class="events section" id="events">
+      <p class="eyebrow">SAVE THE DATES</p>
+      <h2>Our Wedding Celebrations</h2>
+      <p class="section-sub">Three beautiful days, a lifetime of memories.</p>
+      <div class="event-grid">
+        <article class="event-card haldi">
+          <div class="event-icon">☼</div><p class="event-kicker">8 FEBRUARY 2027</p>
+          <h3>Haldi</h3><p class="event-desc">A splash of sunshine, laughter and blessings.</p>
+          <div class="venue">OPAL</div>
+        </article>
+        <article class="event-card mehendi">
+          <div class="event-icon">❀</div><p class="event-kicker">9 FEBRUARY 2027</p>
+          <h3>Mehendi</h3><p class="event-desc">Beautiful patterns, music and joyful moments.</p>
+          <div class="venue">OPAL</div>
+        </article>
+        <article class="event-card wedding">
+          <div class="event-icon">♡</div><p class="event-kicker">10 FEBRUARY 2027</p>
+          <h3>The Wedding</h3><p class="event-desc">The beginning of our forever. Celebrate with us!</p>
+          <div class="venue">OPAL</div>
+        </article>
+      </div>
+    </section>
+
+    <section class="countdown-section section">
+      <p class="eyebrow">THE BIG DAY IS APPROACHING</p><h2>Counting Every Moment</h2>
+      <div class="countdown" aria-label="Countdown to the wedding">
+        <div><strong id="days">---</strong><span>Days</span></div>
+        <div><strong id="hours">--</strong><span>Hours</span></div>
+        <div><strong id="minutes">--</strong><span>Minutes</span></div>
+        <div><strong id="seconds">--</strong><span>Seconds</span></div>
+      </div>
+    </section>
+
+    <section class="share section" id="share">
+      <p class="eyebrow">SPREAD THE LOVE</p><h2>Invite Someone Special</h2>
+      <p class="section-sub">Create a personal invitation link with your guest's name and share it on WhatsApp.</p>
+      <div class="share-box">
+        <label for="guestName">Guest's name</label>
+        <input id="guestName" type="text" maxlength="60" placeholder="Enter guest name (e.g. Rahul Sharma)">
+        <div class="share-actions">
+          <button id="copyLink" class="primary-btn" type="button">Copy personal link</button>
+          <button id="whatsapp" class="whatsapp-btn" type="button">Share on WhatsApp</button>
+        </div>
+        <p id="shareStatus" class="share-status" role="status">Enter a name to create a personalized invitation.</p>
+      </div>
+      <p class="small-note">Tip: Publish this website first. The personal links will then use your live website address.</p>
+    </section>
+  </main>
+
+  <footer><div class="footer-monogram">K <span>♥</span> A</div><p>Made with love for Kartiki & Akash</p><p class="footer-date">8 · 9 · 10 FEBRUARY 2027 | OPAL</p></footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
